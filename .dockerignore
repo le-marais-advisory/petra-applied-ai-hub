@@ -1,0 +1,13 @@
+**/.DS_Store
+**/__pycache__
+**/*.pyc
+.git
+.venv
+.env
+*.env
+.pytest_cache
+tests/
+deploy/
+*.md
+requirements.in
+requirements-dev.txt

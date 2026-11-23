@@ -1,0 +1,6 @@
+# Direct dependencies. requirements.txt pins the full set; regenerate it after changing this file:
+#   python -m venv .venv && .venv/bin/pip install -r requirements.in && .venv/bin/pip freeze --exclude-editable > requirements.txt
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+anthropic>=1.0,<2
+pydantic-settings>=2.4,<3
